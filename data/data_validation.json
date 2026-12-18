@@ -1,0 +1,31 @@
+{
+  "rows": 51,
+  "knowledge_passages": 14,
+  "source_documents": 6,
+  "groups": {
+    "grain": 11,
+    "protein": 13,
+    "veg": 9,
+    "fruit": 7,
+    "dairy": 3,
+    "drink": 4,
+    "fat": 4
+  },
+  "nutrition_basis": {
+    "exchange_estimate": 48,
+    "teaching_assumption": 3
+  },
+  "vegan_protein_choices": 7,
+  "breakfast_grains": 9,
+  "breakfast_protein": 10,
+  "allergen_codes": [
+    "egg",
+    "fish",
+    "milk",
+    "peanut",
+    "soy",
+    "tree_nut",
+    "wheat"
+  ],
+  "checks": "passed"
+}
